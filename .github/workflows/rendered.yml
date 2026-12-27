@@ -13,7 +13,7 @@ concurrency: rendered
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright 1.58 has no Chromium build for ubuntu 26.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
